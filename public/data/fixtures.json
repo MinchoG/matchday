@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:00:07.751Z",
+  "generatedAt": "2026-12-21T12:54:17.572Z",
   "timezone": "Europe/Sofia",
   "from": "2026-12-14",
   "to": "2026-12-28",
@@ -385,11 +385,7 @@
       "homeScore": 1,
       "awayScore": 0,
       "status": "FT",
-      "tv": {
-        "channel": "MAX Sport 3",
-        "source": "MAX Sport",
-        "sourceUrl": "https://maxsport.live/tv-guide/"
-      }
+      "tv": null
     },
     {
       "id": "fd-558488",
@@ -410,28 +406,6 @@
       "tv": null
     },
     {
-      "id": "fd-560697",
-      "date": "2026-12-20",
-      "time": "16:00",
-      "kickoff": "2026-12-20T14:00:00Z",
-      "competition": "Premier League",
-      "home": "Sunderland AFC",
-      "away": "Crystal Palace FC",
-      "venue": "Venue TBA",
-      "heat": 72,
-      "note": "League football",
-      "homeBadge": "https://crests.football-data.org/71.png",
-      "awayBadge": "https://crests.football-data.org/354.png",
-      "homeScore": 2,
-      "awayScore": 2,
-      "status": "FT",
-      "tv": {
-        "channel": "DIEMA SPORT",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport/schedule"
-      }
-    },
-    {
       "id": "fd-560693",
       "date": "2026-12-20",
       "time": "16:00",
@@ -447,11 +421,25 @@
       "homeScore": 4,
       "awayScore": 0,
       "status": "FT",
-      "tv": {
-        "channel": "DIEMA SPORT 2",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
-      }
+      "tv": null
+    },
+    {
+      "id": "fd-560697",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "competition": "Premier League",
+      "home": "Sunderland AFC",
+      "away": "Crystal Palace FC",
+      "venue": "Venue TBA",
+      "heat": 72,
+      "note": "League football",
+      "homeBadge": "https://crests.football-data.org/71.png",
+      "awayBadge": "https://crests.football-data.org/354.png",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "FT",
+      "tv": null
     },
     {
       "id": "fd-560694",
@@ -505,11 +493,7 @@
       "homeScore": 3,
       "awayScore": 2,
       "status": "FT",
-      "tv": {
-        "channel": "DIEMA SPORT 2",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
-      }
+      "tv": null
     },
     {
       "id": "fd-558485",
@@ -581,11 +565,7 @@
       "homeScore": 2,
       "awayScore": 2,
       "status": "FT",
-      "tv": {
-        "channel": "MAX Sport 3",
-        "source": "MAX Sport",
-        "sourceUrl": "https://maxsport.live/tv-guide/"
-      }
+      "tv": null
     },
     {
       "id": "fd-564796",
@@ -603,11 +583,7 @@
       "homeScore": 0,
       "awayScore": 3,
       "status": "FT",
-      "tv": {
-        "channel": "MAX Sport 4",
-        "source": "MAX Sport",
-        "sourceUrl": "https://maxsport.live/tv-guide/"
-      }
+      "tv": null
     },
     {
       "id": "espn-401879202",
@@ -694,24 +670,6 @@
       }
     },
     {
-      "id": "fd-560711",
-      "date": "2026-12-26",
-      "time": "17:00",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "competition": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Brentford FC",
-      "venue": "Venue TBA",
-      "heat": 72,
-      "note": "League football",
-      "homeBadge": "https://crests.football-data.org/349.png",
-      "awayBadge": "https://crests.football-data.org/402.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "NS",
-      "tv": null
-    },
-    {
       "id": "fd-560709",
       "date": "2026-12-26",
       "time": "17:00",
@@ -754,6 +712,24 @@
         "source": "DIEMA XTRA",
         "sourceUrl": "https://diemaxtra.nova.bg/diemasport/schedule"
       }
+    },
+    {
+      "id": "fd-560711",
+      "date": "2026-12-26",
+      "time": "17:00",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "competition": "Premier League",
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "venue": "Venue TBA",
+      "heat": 72,
+      "note": "League football",
+      "homeBadge": "https://crests.football-data.org/349.png",
+      "awayBadge": "https://crests.football-data.org/402.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "NS",
+      "tv": null
     },
     {
       "id": "fd-560710",
@@ -811,7 +787,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "DIEMA SPORT 2",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
+      }
     },
     {
       "id": "fd-560703",
@@ -829,7 +809,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "DIEMA SPORT 2",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
+      }
     },
     {
       "id": "fd-560704",
@@ -847,7 +831,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "DIEMA SPORT 2",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
+      }
     }
   ]
 }
