@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:31:40.178Z",
+  "generatedAt": "2026-12-27T11:44:48.080Z",
   "timezone": "Europe/Sofia",
   "from": "2026-12-20",
   "to": "2027-01-03",
@@ -100,24 +100,6 @@
       "tv": null
     },
     {
-      "id": "fd-560693",
-      "date": "2026-12-20",
-      "time": "16:00",
-      "kickoff": "2026-12-20T14:00:00Z",
-      "competition": "Premier League",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Ipswich Town FC",
-      "venue": "Venue TBA",
-      "heat": 72,
-      "note": "League football",
-      "homeBadge": "https://crests.football-data.org/397.png",
-      "awayBadge": "https://crests.football-data.org/349.png",
-      "homeScore": 4,
-      "awayScore": 0,
-      "status": "FT",
-      "tv": null
-    },
-    {
       "id": "fd-560697",
       "date": "2026-12-20",
       "time": "16:00",
@@ -132,6 +114,24 @@
       "awayBadge": "https://crests.football-data.org/354.png",
       "homeScore": 2,
       "awayScore": 2,
+      "status": "FT",
+      "tv": null
+    },
+    {
+      "id": "fd-560693",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "competition": "Premier League",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Ipswich Town FC",
+      "venue": "Venue TBA",
+      "heat": 72,
+      "note": "League football",
+      "homeBadge": "https://crests.football-data.org/397.png",
+      "awayBadge": "https://crests.football-data.org/349.png",
+      "homeScore": 4,
+      "awayScore": 0,
       "status": "FT",
       "tv": null
     },
@@ -313,11 +313,25 @@
       "homeScore": 2,
       "awayScore": 0,
       "status": "FT",
-      "tv": {
-        "channel": "DIEMA SPORT 2",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
-      }
+      "tv": null
+    },
+    {
+      "id": "fd-560709",
+      "date": "2026-12-26",
+      "time": "17:00",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "competition": "Premier League",
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
+      "venue": "Venue TBA",
+      "heat": 81,
+      "note": "League football",
+      "homeBadge": "https://crests.football-data.org/73.png",
+      "awayBadge": "https://crests.football-data.org/bournemouth.png",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "tv": null
     },
     {
       "id": "fd-560711",
@@ -338,26 +352,22 @@
       "tv": null
     },
     {
-      "id": "fd-560709",
+      "id": "fd-560708",
       "date": "2026-12-26",
       "time": "17:00",
       "kickoff": "2026-12-26T15:00:00Z",
       "competition": "Premier League",
-      "home": "Tottenham Hotspur FC",
-      "away": "AFC Bournemouth",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
       "venue": "Venue TBA",
-      "heat": 81,
+      "heat": 72,
       "note": "League football",
-      "homeBadge": "https://crests.football-data.org/73.png",
-      "awayBadge": "https://crests.football-data.org/bournemouth.png",
-      "homeScore": 1,
-      "awayScore": 0,
+      "homeBadge": "https://crests.football-data.org/63.png",
+      "awayBadge": "https://crests.football-data.org/397.png",
+      "homeScore": 0,
+      "awayScore": 4,
       "status": "FT",
-      "tv": {
-        "channel": "DIEMA SPORT 2",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
-      }
+      "tv": null
     },
     {
       "id": "fd-560705",
@@ -375,33 +385,7 @@
       "homeScore": 0,
       "awayScore": 2,
       "status": "FT",
-      "tv": {
-        "channel": "DIEMA SPORT",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport/schedule"
-      }
-    },
-    {
-      "id": "fd-560708",
-      "date": "2026-12-26",
-      "time": "17:00",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "competition": "Premier League",
-      "home": "Fulham FC",
-      "away": "Brighton & Hove Albion FC",
-      "venue": "Venue TBA",
-      "heat": 72,
-      "note": "League football",
-      "homeBadge": "https://crests.football-data.org/63.png",
-      "awayBadge": "https://crests.football-data.org/397.png",
-      "homeScore": 0,
-      "awayScore": 4,
-      "status": "FT",
-      "tv": {
-        "channel": "DIEMA SPORT 3",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport3/schedule"
-      }
+      "tv": null
     },
     {
       "id": "fd-560710",
@@ -419,11 +403,7 @@
       "homeScore": 1,
       "awayScore": 1,
       "status": "FT",
-      "tv": {
-        "channel": "DIEMA SPORT 2",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
-      }
+      "tv": null
     },
     {
       "id": "fd-560707",
@@ -576,28 +556,6 @@
       }
     },
     {
-      "id": "fd-560717",
-      "date": "2026-12-30",
-      "time": "21:30",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "competition": "Premier League",
-      "home": "Manchester United FC",
-      "away": "Sunderland AFC",
-      "venue": "Venue TBA",
-      "heat": 81,
-      "note": "League football",
-      "homeBadge": "https://crests.football-data.org/66.png",
-      "awayBadge": "https://crests.football-data.org/71.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "NS",
-      "tv": {
-        "channel": "DIEMA SPORT",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport/schedule"
-      }
-    },
-    {
       "id": "fd-560713",
       "date": "2026-12-30",
       "time": "21:30",
@@ -650,6 +608,28 @@
       "awayScore": null,
       "status": "NS",
       "tv": null
+    },
+    {
+      "id": "fd-560717",
+      "date": "2026-12-30",
+      "time": "21:30",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "competition": "Premier League",
+      "home": "Manchester United FC",
+      "away": "Sunderland AFC",
+      "venue": "Venue TBA",
+      "heat": 81,
+      "note": "League football",
+      "homeBadge": "https://crests.football-data.org/66.png",
+      "awayBadge": "https://crests.football-data.org/71.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "NS",
+      "tv": {
+        "channel": "DIEMA SPORT",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport/schedule"
+      }
     },
     {
       "id": "fd-560712",
@@ -769,7 +749,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "DIEMA SPORT 2",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
+      }
     },
     {
       "id": "fd-564807",
@@ -827,25 +811,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
-    },
-    {
-      "id": "fd-560727",
-      "date": "2027-01-02",
-      "time": "17:00",
-      "kickoff": "2027-01-02T15:00:00Z",
-      "competition": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Coventry City FC",
-      "venue": "Venue TBA",
-      "heat": 81,
-      "note": "League football",
-      "homeBadge": "https://crests.football-data.org/64.png",
-      "awayBadge": "https://crests.football-data.org/1076.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "MAX Sport 3",
+        "source": "MAX Sport",
+        "sourceUrl": "https://maxsport.live/tv-guide/"
+      }
     },
     {
       "id": "fd-560723",
@@ -881,7 +851,33 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "DIEMA SPORT 2",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
+      }
+    },
+    {
+      "id": "fd-560727",
+      "date": "2027-01-02",
+      "time": "17:00",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "competition": "Premier League",
+      "home": "Liverpool FC",
+      "away": "Coventry City FC",
+      "venue": "Venue TBA",
+      "heat": 81,
+      "note": "League football",
+      "homeBadge": "https://crests.football-data.org/64.png",
+      "awayBadge": "https://crests.football-data.org/1076.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "NS",
+      "tv": {
+        "channel": "DIEMA SPORT 3",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport3/schedule"
+      }
     },
     {
       "id": "fd-560729",
@@ -899,7 +895,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "DIEMA SPORT",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport/schedule"
+      }
     },
     {
       "id": "fd-560726",
@@ -935,7 +935,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "MAX Sport 4",
+        "source": "MAX Sport",
+        "sourceUrl": "https://maxsport.live/tv-guide/"
+      }
     },
     {
       "id": "fd-558471",
@@ -953,7 +957,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "MAX Sport 3",
+        "source": "MAX Sport",
+        "sourceUrl": "https://maxsport.live/tv-guide/"
+      }
     },
     {
       "id": "fd-560722",
@@ -971,7 +979,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "DIEMA SPORT 2",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
+      }
     },
     {
       "id": "fd-564799",
@@ -1007,7 +1019,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "MAX Sport 3",
+        "source": "MAX Sport",
+        "sourceUrl": "https://maxsport.live/tv-guide/"
+      }
     },
     {
       "id": "fd-564805",
