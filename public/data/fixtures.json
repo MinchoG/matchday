@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:38:23.926Z",
+  "generatedAt": "2026-12-29T13:28:45.213Z",
   "timezone": "Europe/Sofia",
   "from": "2026-12-22",
   "to": "2027-01-05",
@@ -23,6 +23,24 @@
       "homeBadge": "https://crests.football-data.org/58.png",
       "awayBadge": "https://crests.football-data.org/341.png",
       "homeScore": 2,
+      "awayScore": 0,
+      "status": "FT",
+      "tv": null
+    },
+    {
+      "id": "fd-560711",
+      "date": "2026-12-26",
+      "time": "17:00",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "competition": "Premier League",
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "venue": "Venue TBA",
+      "heat": 72,
+      "note": "League football",
+      "homeBadge": "https://crests.football-data.org/349.png",
+      "awayBadge": "https://crests.football-data.org/402.png",
+      "homeScore": 0,
       "awayScore": 0,
       "status": "FT",
       "tv": null
@@ -60,24 +78,6 @@
       "awayBadge": "https://crests.football-data.org/71.png",
       "homeScore": 0,
       "awayScore": 2,
-      "status": "FT",
-      "tv": null
-    },
-    {
-      "id": "fd-560711",
-      "date": "2026-12-26",
-      "time": "17:00",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "competition": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Brentford FC",
-      "venue": "Venue TBA",
-      "heat": 72,
-      "note": "League football",
-      "homeBadge": "https://crests.football-data.org/349.png",
-      "awayBadge": "https://crests.football-data.org/402.png",
-      "homeScore": 0,
-      "awayScore": 0,
       "status": "FT",
       "tv": null
     },
@@ -471,7 +471,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "MAX Sport 4 BG",
+        "source": "TheSportsDB",
+        "sourceUrl": "https://www.thesportsdb.com/"
+      }
     },
     {
       "id": "fd-558478",
@@ -530,6 +534,28 @@
       "awayScore": null,
       "status": "NS",
       "tv": null
+    },
+    {
+      "id": "fd-560725",
+      "date": "2027-01-02",
+      "time": "17:00",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "competition": "Premier League",
+      "home": "Arsenal FC",
+      "away": "Ipswich Town FC",
+      "venue": "Venue TBA",
+      "heat": 81,
+      "note": "League football",
+      "homeBadge": "https://crests.football-data.org/57.png",
+      "awayBadge": "https://crests.football-data.org/349.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "NS",
+      "tv": {
+        "channel": "DIEMA SPORT 2",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
+      }
     },
     {
       "id": "fd-560727",
@@ -591,28 +617,6 @@
         "channel": "DIEMA SPORT",
         "source": "DIEMA XTRA",
         "sourceUrl": "https://diemaxtra.nova.bg/diemasport/schedule"
-      }
-    },
-    {
-      "id": "fd-560725",
-      "date": "2027-01-02",
-      "time": "17:00",
-      "kickoff": "2027-01-02T15:00:00Z",
-      "competition": "Premier League",
-      "home": "Arsenal FC",
-      "away": "Ipswich Town FC",
-      "venue": "Venue TBA",
-      "heat": 81,
-      "note": "League football",
-      "homeBadge": "https://crests.football-data.org/57.png",
-      "awayBadge": "https://crests.football-data.org/349.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "NS",
-      "tv": {
-        "channel": "DIEMA SPORT 2",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
       }
     },
     {
