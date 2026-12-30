@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:29:27.633Z",
+  "generatedAt": "2026-12-30T12:46:21.834Z",
   "timezone": "Europe/Sofia",
   "from": "2026-12-23",
   "to": "2027-01-06",
@@ -205,11 +205,7 @@
       "homeScore": 0,
       "awayScore": 5,
       "status": "FT",
-      "tv": {
-        "channel": "DIEMA SPORT",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport/schedule"
-      }
+      "tv": null
     },
     {
       "id": "fd-560719",
@@ -227,11 +223,7 @@
       "homeScore": 1,
       "awayScore": 1,
       "status": "FT",
-      "tv": {
-        "channel": "DIEMA SPORT 2",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
-      }
+      "tv": null
     },
     {
       "id": "fd-560720",
@@ -249,11 +241,7 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "FT",
-      "tv": {
-        "channel": "DIEMA SPORT 3",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport3/schedule"
-      }
+      "tv": null
     },
     {
       "id": "espn-401878730",
@@ -536,6 +524,28 @@
       "tv": null
     },
     {
+      "id": "fd-560729",
+      "date": "2027-01-02",
+      "time": "17:00",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "competition": "Premier League",
+      "home": "Nottingham Forest FC",
+      "away": "Fulham FC",
+      "venue": "Venue TBA",
+      "heat": 72,
+      "note": "League football",
+      "homeBadge": "https://crests.football-data.org/351.png",
+      "awayBadge": "https://crests.football-data.org/63.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "NS",
+      "tv": {
+        "channel": "DIEMA SPORT",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport/schedule"
+      }
+    },
+    {
       "id": "fd-560725",
       "date": "2027-01-02",
       "time": "17:00",
@@ -596,28 +606,6 @@
       "awayScore": null,
       "status": "NS",
       "tv": null
-    },
-    {
-      "id": "fd-560729",
-      "date": "2027-01-02",
-      "time": "17:00",
-      "kickoff": "2027-01-02T15:00:00Z",
-      "competition": "Premier League",
-      "home": "Nottingham Forest FC",
-      "away": "Fulham FC",
-      "venue": "Venue TBA",
-      "heat": 72,
-      "note": "League football",
-      "homeBadge": "https://crests.football-data.org/351.png",
-      "awayBadge": "https://crests.football-data.org/63.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "NS",
-      "tv": {
-        "channel": "DIEMA SPORT",
-        "source": "DIEMA XTRA",
-        "sourceUrl": "https://diemaxtra.nova.bg/diemasport/schedule"
-      }
     },
     {
       "id": "fd-564800",
@@ -1005,7 +993,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "MAX Sport 3",
+        "source": "MAX Sport",
+        "sourceUrl": "https://maxsport.live/tv-guide/"
+      }
     },
     {
       "id": "fd-558461",
@@ -1020,24 +1012,6 @@
       "note": "League football",
       "homeBadge": "https://crests.football-data.org/107.png",
       "awayBadge": "https://crests.football-data.org/5911.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "NS",
-      "tv": null
-    },
-    {
-      "id": "fd-560732",
-      "date": "2027-01-05",
-      "time": "21:30",
-      "kickoff": "2027-01-05T19:30:00Z",
-      "competition": "Premier League",
-      "home": "Arsenal FC",
-      "away": "Brentford FC",
-      "venue": "Venue TBA",
-      "heat": 81,
-      "note": "League football",
-      "homeBadge": "https://crests.football-data.org/57.png",
-      "awayBadge": "https://crests.football-data.org/402.png",
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
@@ -1062,6 +1036,28 @@
       "tv": null
     },
     {
+      "id": "fd-560732",
+      "date": "2027-01-05",
+      "time": "21:30",
+      "kickoff": "2027-01-05T19:30:00Z",
+      "competition": "Premier League",
+      "home": "Arsenal FC",
+      "away": "Brentford FC",
+      "venue": "Venue TBA",
+      "heat": 81,
+      "note": "League football",
+      "homeBadge": "https://crests.football-data.org/57.png",
+      "awayBadge": "https://crests.football-data.org/402.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "NS",
+      "tv": {
+        "channel": "DIEMA SPORT 2",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport2/schedule"
+      }
+    },
+    {
       "id": "fd-560738",
       "date": "2027-01-05",
       "time": "21:30",
@@ -1077,7 +1073,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "DIEMA SPORT",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport/schedule"
+      }
     },
     {
       "id": "fd-560735",
@@ -1113,7 +1113,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "MAX Sport 3",
+        "source": "MAX Sport",
+        "sourceUrl": "https://maxsport.live/tv-guide/"
+      }
     },
     {
       "id": "fd-560739",
@@ -1131,7 +1135,11 @@
       "homeScore": null,
       "awayScore": null,
       "status": "NS",
-      "tv": null
+      "tv": {
+        "channel": "DIEMA SPORT 3",
+        "source": "DIEMA XTRA",
+        "sourceUrl": "https://diemaxtra.nova.bg/diemasport3/schedule"
+      }
     },
     {
       "id": "espn-401875070",
